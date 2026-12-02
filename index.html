@@ -9,10 +9,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="blog.css" />
   </head>
   <body>
     <header class="header">
-      <a class="brand" href="#" aria-label="The Beauty of Korea home">
+      <a class="brand" href="index.html" aria-label="The Beauty of Korea home">
         <span class="brand-mark">한</span>
         <span>The Beauty of Korea</span>
       </a>
@@ -20,8 +21,9 @@
         <a class="active" href="#stories">Stories</a>
         <a href="#culture">Culture</a>
         <a href="#about">About</a>
+        <a href="blog.html">Blog</a>
       </nav>
-      <button class="menu-button" aria-label="Open menu">☰</button>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false">☰</button>
     </header>
 
     <main>
@@ -54,7 +56,7 @@
             <p class="eyebrow">FERMENTED WITH LOVE</p>
             <h2>Kimchi: Korea's<br />living heritage</h2>
             <p>Kimchi is much more than a side dish. Made with salted vegetables, chili, garlic, ginger, and other seasonings, it is fermented with patience and transformed by time.</p>
-            <p>For many Koreans, kimchi represents nourishment, family traditions, and identity. Its aroma recalls the changing seasons, especially during gimjang—the annual community practice of preparing and sharing kimchi before winter.</p>
+            <p>For many Koreans, kimchi represents nourishment, family traditions, and identity. Its aroma recalls the changing seasons, especially during gimjang—the annual community practice of preparing kimchi for the winter.</p>
             <a class="text-link" href="#about">Discover the tradition <span>→</span></a>
           </div>
         </article>
@@ -63,14 +65,37 @@
           <div class="card-copy">
             <p class="eyebrow">ROLLED WITH CARE</p>
             <h2>Kimbap: a little<br />journey in every roll</h2>
-            <p>Steamed rice, colorful vegetables, egg, meat or tofu, and seasonings are rolled together in roasted seaweed. Sliced into neat circles, kimbap turns a simple meal into a feast of color and texture.</p>
-            <p>It is the trusted companion of school picnics, train trips, family outings, and busy lunch breaks. Every bite brings together familiar ingredients—and a feeling that someone took care to prepare it.</p>
+            <p>Steamed rice, colorful vegetables, egg, meat or tofu, and seasonings are rolled together in roasted seaweed. Sliced into neat circles, kimbap turns a simple meal into a feast of color and flavor.</p>
+            <p>It is the trusted companion of school picnics, train trips, family outings, and busy lunch breaks. Every bite brings together familiar ingredients—and a feeling that someone took care in preparing it.</p>
             <a class="text-link" href="#about">Explore this everyday favorite <span>→</span></a>
           </div>
           <div class="card-image kimbap-image">
             <span class="card-number">02</span>
           </div>
         </article>
+      </section>
+
+      <section class="home-blog-heading">
+        <div>
+          <p class="eyebrow">FROM THE JOURNAL</p>
+          <h2>Latest blog posts</h2>
+        </div>
+        <a class="text-link" href="blog.html">View all stories <span>→</span></a>
+      </section>
+
+      <section class="home-blog" aria-label="Latest blog posts">
+        <a class="home-blog-card home-blog-kimjang" href="blog.html#kimjang">
+          <p class="eyebrow">TRADITION</p>
+          <h3>Kimjang: making more than kimchi</h3>
+        </a>
+        <a class="home-blog-card home-blog-picnic" href="blog.html#picnic">
+          <p class="eyebrow">EVERYDAY LIFE</p>
+          <h3>A perfect Korean picnic</h3>
+        </a>
+        <a class="home-blog-card home-blog-hanok" href="blog.html#hanok">
+          <p class="eyebrow">PLACES</p>
+          <h3>The quiet beauty of hanok</h3>
+        </a>
       </section>
 
       <section class="quote-section">
@@ -92,7 +117,7 @@
     </main>
 
     <footer>
-      <a class="brand footer-brand" href="#"><span class="brand-mark">한</span><span>The Beauty of Korea</span></a>
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">한</span><span>The Beauty of Korea</span></a>
       <p>Celebrating Korean culture, one story at a time.</p>
       <p>© 2026 The Beauty of Korea</p>
     </footer>

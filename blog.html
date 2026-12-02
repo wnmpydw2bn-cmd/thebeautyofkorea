@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="The Beauty of Korea blog — stories about Korean food, culture, traditions, and everyday life." />
+    <title>Blog — The Beauty of Korea</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="blog.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="index.html" aria-label="The Beauty of Korea home">
+        <span class="brand-mark">한</span>
+        <span>The Beauty of Korea</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#stories">Stories</a>
+        <a href="index.html#culture">Culture</a>
+        <a href="index.html#about">About</a>
+        <a class="active" href="blog.html">Blog</a>
+      </nav>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+      <section class="blog-hero">
+        <p class="eyebrow">THE BEAUTY OF KOREA JOURNAL</p>
+        <h1>Stories to <em>explore.</em></h1>
+        <p>Food, traditions, and places that reveal the warmth of Korean culture.</p>
+      </section>
+
+      <section class="blog-grid" aria-label="Latest blog posts">
+        <article class="blog-card" id="kimjang">
+          <a class="blog-card-image kimjang-image" href="#kimjang" aria-label="Read Kimjang: Making More Than Kimchi"></a>
+          <div class="blog-card-copy">
+            <p class="eyebrow">TRADITION · 5 MIN READ</p>
+            <h2><a href="#kimjang">Kimjang: making more than kimchi</a></h2>
+            <p>Discover how communities prepare, share, and preserve kimchi together during Korea's winter-making tradition.</p>
+            <a class="text-link" href="#kimjang">Read story <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="blog-card" id="picnic">
+          <a class="blog-card-image picnic-image" href="#picnic" aria-label="Read A Perfect Korean Picnic"></a>
+          <div class="blog-card-copy">
+            <p class="eyebrow">EVERYDAY LIFE · 4 MIN READ</p>
+            <h2><a href="#picnic">A perfect Korean picnic</a></h2>
+            <p>From kimbap rolls to seasonal fruit, learn what makes an outing by the Han River feel like a celebration.</p>
+            <a class="text-link" href="#picnic">Read story <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="blog-card" id="hanok">
+          <a class="blog-card-image hanok-image" href="#hanok" aria-label="Read The Quiet Beauty of Hanok"></a>
+          <div class="blog-card-copy">
+            <p class="eyebrow">PLACES · 6 MIN READ</p>
+            <h2><a href="#hanok">The quiet beauty of hanok</a></h2>
+            <p>Explore Korea's traditional wooden homes, designed for changing seasons and a close relationship with nature.</p>
+            <a class="text-link" href="#hanok">Read story <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <section class="newsletter" id="newsletter">
+        <div>
+          <p class="eyebrow">FROM KOREA, WITH LOVE</p>
+          <h2>More stories worth savoring</h2>
+        </div>
+        <form class="subscribe-form">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" placeholder="Your email address" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">한</span><span>The Beauty of Korea</span></a>
+      <p>Celebrating Korean culture, one story at a time.</p>
+      <p>© 2026 The Beauty of Korea</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
