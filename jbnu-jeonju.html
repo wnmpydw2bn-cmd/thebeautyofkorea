@@ -3,13 +3,74 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="refresh" content="0; url=index.html#stories" />
-    <meta name="robots" content="noindex" />
-    <title>JBNU Story — The Beauty of Korea</title>
+    <meta name="description" content="A student's personal story of studying at Jeonbuk National University in Jeonju, South Korea." />
+    <title>My Amazing Life at Jeonbuk National University — The Beauty of Korea</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <script>window.location.replace('index.html#stories');</script>
+    <link rel="stylesheet" href="blog.css" />
   </head>
   <body>
-    <p>The Jeonbuk National University story has moved to the <a href="index.html#stories">Stories section</a>.</p>
+    <header class="header">
+      <a class="brand" href="index.html" aria-label="The Beauty of Korea home"><span class="brand-mark">한</span><span>The Beauty of Korea</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="active" href="index.html#stories">Stories</a><a href="index.html#culture">Culture</a><a href="index.html#about">About</a><a href="blog.html">Blog</a>
+      </nav>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+      <article class="article">
+        <header class="article-header">
+          <p class="eyebrow">STUDENT LIFE · JEONJU · 7 MIN READ</p>
+          <h1>My amazing life at <em>Jeonbuk National University</em></h1>
+          <p class="article-deck">A personal story of Korean food, campus traditions, new friendships, and the welcoming community that makes studying in Jeonju so special.</p>
+        </header>
+
+        <figure class="article-hero">
+          <img src="WhatsApp%20Image%202026-12-02%20at%206.53.29%20PM%20(1).jpeg" alt="A Korean meal with kimchi, vegetables, and shared dishes" />
+          <figcaption>A table full of Korean dishes—and a meal made memorable by sharing it with friends.</figcaption>
+        </figure>
+
+        <div class="article-body">
+          <p>I am studying at <strong>Jeonbuk National University (JBNU)</strong> in Jeonju, South Korea, and it has been a truly amazing experience. I have found a welcoming environment where people are friendly, supportive, and ready to help. Being far from home can be a big adjustment, but the kindness I have experienced has helped me feel comfortable and included.</p>
+          <p>One of my favorite parts of student life is sharing everyday moments with friends. We gathered around a table covered with Korean dishes—kimchi, seasoned vegetables, noodles, and a sizzling main dish. There was something new to try in every small plate, and sharing the meal gave us time to talk, laugh, and enjoy being together.</p>
+
+          <h2>A campus where tradition meets student life</h2>
+          <figure class="article-figure article-figure-wide">
+            <img src="WhatsApp%20Image%202026-12-02%20at%206.53.26%20PM.jpeg" alt="A traditional Korean pavilion on the JBNU campus at sunset" />
+            <figcaption>The traditional pavilion is especially beautiful in the warm evening light.</figcaption>
+          </figure>
+          <p>JBNU has a beautiful campus where modern university life sits alongside Korean tradition. One evening, I stopped to admire a traditional-style pavilion, its wooden structure and curved tiled roof glowing beneath the sunset sky. It was a peaceful place to pause, take photos, and appreciate the culture and history that make Jeonju so special.</p>
+
+          <h2>Friendly people and memories to keep</h2>
+          <figure class="article-figure">
+            <img src="WhatsApp%20Image%202026-12-02%20at%206.53.29%20PM.jpeg" alt="Students proudly showing their handmade colorful bracelets and keychains" />
+            <figcaption>Handmade bracelets and keychains became keepsakes of a fun day with friends.</figcaption>
+          </figure>
+          <p>The people at JBNU have made a real difference in my experience. Fellow students and university staff have been friendly and supportive, helping us with many things as we settle into campus life. I especially appreciate how willing people are to guide us and make sure we do not feel alone.</p>
+          <p>Spending time with friends and making colorful handmade accessories was another lovely memory. We showed off our bracelets and keychains together, each one reflecting a little bit of our personality. Simple moments like these have helped me build friendships and feel part of the university community.</p>
+
+          <h2>Proud to call JBNU my university</h2>
+          <figure class="article-figure article-figure-wide">
+            <img src="WhatsApp%20Image%202026-12-02%20at%206.53.25%20PM.jpeg" alt="The JBNU sign surrounded by greenery on campus" />
+            <figcaption>The JBNU sign, set among the green campus grounds.</figcaption>
+          </figure>
+          <p>Jeonbuk National University is one of the best universities in Jeonju, and I feel proud to study here. The campus is welcoming and inspiring, and the university helps students in many ways. For me, studying at JBNU is about more than classes: it is also a chance to grow, discover Korean culture, make friends, and become more confident.</p>
+          <blockquote>“The best part of studying somewhere new is finding people who help it feel like home.”</blockquote>
+          <p>I truly love the way people at JBNU support us in everything. My time in Jeonju has been an amazing journey, and I am grateful for every meal shared, every new friendship, and every opportunity to learn. I will always treasure these memories from South Korea.</p>
+        </div>
+        <a class="article-back text-link" href="index.html#stories"><span>←</span> Back to Stories</a>
+      </article>
+
+      <section class="newsletter" id="about">
+        <div><p class="eyebrow">FROM KOREA, WITH LOVE</p><h2>Stories worth savoring</h2></div>
+        <form class="subscribe-form"><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Your email address" /><button type="submit">Subscribe</button></form>
+      </section>
+    </main>
+
+    <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">한</span><span>The Beauty of Korea</span></a><p>Celebrating Korean culture, one story at a time.</p><p>© 2026 The Beauty of Korea</p></footer>
+    <script src="script.js"></script>
   </body>
 </html>
